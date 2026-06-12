@@ -269,5 +269,7 @@ Frontend will run at: **http://localhost:3000**
 ### Course Management (CRUD Operations)
 
 <img width="1896" height="889" alt="image" src="https://github.com/user-attachments/assets/7a579ab6-9344-421a-928d-2cee8f2756f8" />
-**Student Information Management**
+
+### Student Information Management
+
 <img width="1905" height="898" alt="image" src="https://github.com/user-attachments/assets/c52de1c7-40d8-4261-99a9-b9ca2434ac0b" />
