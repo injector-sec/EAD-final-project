@@ -26,9 +26,8 @@ course-portal/
 │   │   ├── authRoutes.js
 │   │   ├── courseRoutes.js
 │   │   └── enrollmentRoutes.js
-│   ├── seed.js               # Database seeder
 │   ├── server.js             # Entry point
-│   ├── .env                  # Environment variables
+│   ├── .env.example                  # Dummy Environment variables
 │   └── package.json
 │
 └── frontend/                 # React JS application
@@ -59,7 +58,7 @@ course-portal/
     │   │   └── global.css
     │   ├── App.js
     │   └── index.js
-    ├── .env
+    ├── .env.example   # dummy env variables
     └── package.json
 ```
 
