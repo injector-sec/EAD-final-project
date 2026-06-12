@@ -251,14 +251,23 @@ Frontend will run at: **http://localhost:3000**
 <img width="675" height="911" alt="image" src="https://github.com/user-attachments/assets/5502540a-e168-41bc-a83a-a0cc9c511910" />
 
 ### Registeration Screen
+
 <img width="1051" height="880" alt="image" src="https://github.com/user-attachments/assets/d2b774cf-fbe3-47ec-b0bc-201c073e887b" />
+
 ### Student Dashboard
+
 <img width="1917" height="898" alt="image" src="https://github.com/user-attachments/assets/b14ba1ec-2812-4f6f-a855-074b0ca766eb" />
+
 ### Student Enrolled Courses
+
 <img width="1898" height="865" alt="image" src="https://github.com/user-attachments/assets/263d2994-cf67-4b2e-a52c-042e0138094a" />
+
 ### Admin Dashboard:
+
 <img width="1920" height="873" alt="image" src="https://github.com/user-attachments/assets/e17a3c07-f05b-4baa-9ece-39fb00c1f3c7" />
+
 ### Course Management (CRUD Operations)
+
 <img width="1896" height="889" alt="image" src="https://github.com/user-attachments/assets/7a579ab6-9344-421a-928d-2cee8f2756f8" />
 **Student Information Management**
 <img width="1905" height="898" alt="image" src="https://github.com/user-attachments/assets/c52de1c7-40d8-4261-99a9-b9ca2434ac0b" />
